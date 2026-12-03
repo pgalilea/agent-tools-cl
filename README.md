@@ -11,6 +11,7 @@ Chilean indicators and public data:
 - **IMACEC**
 - **unemployment**
 - **holidays**
+
 as both a **CLI** and an **MCP server**.
 
 Every value is fetched from multiple sources in parallel and validated against sanity bounds and freshness; the first source whose value passes validation wins. If every source fails, the tool exits with an error instead of returning a stale or untrustworthy number.
